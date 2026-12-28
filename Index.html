@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#591d35">
+<title>For Arya ❤️ — From Jagan</title>
+
+<style>
+:root{
+ --wine:#591d35;
+ --dark:#2b101d;
+ --rose:#a94f70;
+ --light:#f9e9ef;
+ --pink:#eab9ca;
+ --gold:#e7c58b;
+ --paper:#fff7f0;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ margin:0;
+ color:var(--light);
+ font-family:Georgia,serif;
+ background:
+ radial-gradient(circle at 10% 5%,#8d3658,transparent 30%),
+ radial-gradient(circle at 90% 50%,#62243e,transparent 35%),
+ var(--dark);
+ line-height:1.7;
+}
+button,a{font:inherit}
+button{cursor:pointer}
+.hidden{display:none!important}
+.wrap{width:min(950px,92%);margin:auto}
+.center{text-align:center}
+.muted{color:#d8b8c4}
+.eyebrow{
+ color:var(--gold);
+ text-transform:uppercase;
+ letter-spacing:3px;
+ font:11px Arial,sans-serif;
+}
+h1{font-size:clamp(3rem,10vw,6rem);line-height:1.05;margin:15px 0}
+h2{font-size:clamp(2rem,6vw,3.5rem);line-height:1.15}
+h3{font-size:1.35rem}
+.btn{
+ display:inline-block;
+ padding:12px 24px;
+ border:1px solid #e6b5c7;
+ border-radius:50px;
+ background:linear-gradient(135deg,#a94f70,#69243f);
+ color:white;
+ text-decoration:none;
+ box-shadow:0 8px 25px #16081066;
+ transition:.25s;
+}
+.btn:hover{transform:translateY(-3px);filter:brightness(1.1)}
+.btn.outline{background:transparent}
+section{padding:75px 0;border-top:1px solid #ffffff17}
+.hero{
+ min-height:100svh;
+ display:grid;
+ place-items:center;
+ text-align:center;
+ padding:30px 0;
+}
+.hero-card{max-width:750px;padding:25px 10px}
+.heart{
+ color:#ffb8ce;
+ font-size:30px;
+ animation:heartbeat 1.5s infinite;
+}
+@keyframes heartbeat{50%{transform:scale(1.2)}}
+.floating{
+ font-size:clamp(45px,13vw,90px);
+ animation:float 3s ease-in-out infinite;
+}
+@keyframes float{50%{transform:translateY(-12px) rotate(5deg)}}
+.choice{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:25px 0}
+.response{min-height:45px;color:#ffd1df;font-size:1.1rem}
+.topbar{
+ position:sticky;top:0;z-index:10;
+ background:#2b101deF;
+ backdrop-filter:blur(12px);
+ border-bottom:1px solid #ffffff20;
+}
+.nav{
+ display:flex;justify-content:space-between;align-items:center;
+ gap:15px;padding:12px 0;flex-wrap:wrap;
+}
+.brand{color:#f3c6d5;font-size:1.1rem}
+.navlinks{display:flex;gap:15px;flex-wrap:wrap}
+.navlinks a{color:#f0cbd7;text-decoration:none;font:12px Arial}
+.navlinks a:hover{color:white}
+.paper{
+ background:var(--paper);
+ color:#492b38;
+ padding:clamp(25px,5vw,48px);
+ border-radius:5px;
+ box-shadow:0 18px 50px #16081066;
+}
+.paper h2,.paper h3{color:#792d4b}
+.paper p{white-space:pre-line}
+.signature{font-style:italic;text-align:right;color:#8b3b5b}
+.grid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:17px;
+}
+.card{
+ background:linear-gradient(145deg,#74334f,#411b30);
+ border:1px solid #c47b98;
+ border-radius:18px;
+ padding:22px;
+ transition:.25s;
+}
+.card:hover{transform:translateY(-5px);border-color:#f3c6d5}
+.card .emoji{font-size:35px}
+.card h3{color:#ffe4ed}
+.card p{color:#e3c4cf}
+.note{
+ cursor:pointer;
+ min-height:150px;
+}
+.note small{color:var(--gold)}
+.modal{
+ position:fixed;inset:0;z-index:30;
+ background:#160810dd;
+ display:grid;place-items:center;padding:18px;
+}
+.modalbox{
+ background:var(--paper);color:#492b38;
+ width:min(600px,100%);
+ max-height:85svh;overflow:auto;
+ padding:30px;border-radius:8px;
+}
+.modalbox h2{color:#792d4b}
+.modalbox p{white-space:pre-line}
+.close{
+ float:right;border:0;border-radius:50%;
+ width:35px;height:35px;background:#ead5de;
+}
+.gift{display:flex;flex-direction:column;gap:10px}
+.gift .btn{margin-top:auto;text-align:center}
+.gift .price{color:var(--gold);font-size:.85rem}
+.poem{
+ font-size:clamp(1rem,2.8vw,1.3rem);
+ line-height:2;
+ white-space:pre-line;
+}
+.proposal{
+ padding:35px 20px;
+ border:1px solid #d995ad;
+ border-radius:22px;
+ background:linear-gradient(145deg,#63243e,#351423);
+}
+.yes-buttons{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:25px}
+.footer{padding:45px 0;text-align:center;color:#d8b8c4}
+@media(max-width:600px){
+ .nav{flex-direction:column;align-items:flex-start}
+ .navlinks{gap:11px}
+ section{padding:55px 0}
+}
+</style>
+</head>
+
+<body>
+
+<!-- OPENING GATE -->
+<div id="gate" style="
+ position:fixed;inset:0;z-index:50;
+ background:linear-gradient(145deg,#2b101d,#682640);
+ display:grid;place-items:center;padding:22px;">
+ <div class="center" style="max-width:550px">
+  <div class="floating">💌</div>
+  <p class="eyebrow">A little question for you</p>
+  <h1 style="font-size:clamp(2.5rem,9vw,4.5rem)">Before You Open This…</h1>
+  <p style="font-size:1.2rem;color:#f4d7e1">
+   Agar tere dil mein bhi thodi si feelings hain,<br>
+   tabhi isse kholna, Madam Ji. ❤️
+  </p>
+  <p class="muted">This little website is made only for you.</p>
+  <button class="btn" onclick="openWebsite()">I want to open it 💗</button>
+  <p id="gateMessage" class="muted"></p>
+ </div>
+</div>
+
+<header class="topbar">
+ <div class="wrap nav">
+  <div class="brand">♡ Arya & Jagan</div>
+  <nav class="navlinks">
+   <a href="#letter">LOVE LETTER</a>
+   <a href="#shayari">SHAYARI</a>
+   <a href="#notes">NOTES</a>
+   <a href="#gifts">GIFTS</a>
+   <a href="#proposal">PROPOSAL</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero">
+ <div class="wrap hero-card">
+  <div class="heart">♡</div>
+  <p class="eyebrow">A little something for someone special</p>
+  <div class="floating">🌹</div>
+  <h1>Hey, Madam Ji!</h1>
+  <h2 style="color:#f0b8ca">This one's for you, Arya.</h2>
+  <p class="muted">
+   I don't know how to explain everything I feel,<br>
+   but I thought I should try.
+  </p>
+  <a class="btn" href="#letter">Open Your Letter 💌</a>
+ </div>
+</section>
+
+<!-- LOVE LETTER -->
+<section id="letter">
+ <div class="wrap">
+  <div class="center">
+   <p class="eyebrow">A letter from my heart</p>
+   <h2>To My Madam Ji, Arya ❤️</h2>
+  </div>
+  <div class="paper">
+   <p>Dear Madam Ji,
+
+Pata nahi kya hai aur kya nahi, lekin ek baat hai jo main tumhe batana chahta hoon.
+
+Pehle main itna kisi ke baare mein nahi sochta tha. Lekin pichhle 7–8 din se kuch alag sa feel ho raha hai.
+
+Pehle din se hi pata nahi kaise, tumse baat karna achha lagne laga. Ab kabhi-kabhi bina kisi reason ke tumse baat karne ka mann karta hai.
+
+Tum achhi lagne lagi ho, Arya.
+
+Kabhi mann karta hai ki tumhare saath aur waqt spend karun. Tumhari baatein sunu, tumhe aur achhe se jaanu. Kabhi mann karta hai tumhe hug karun aur bas kuch der tumhare paas baithun.
+
+Mujhe nahi pata ye feelings kitni jaldi aayi hain, lekin jo bhi hain, mere liye real hain.
+
+Main tumhare saath sirf kuch din ki baatein nahi, balki life ke chhote-bade moments share karna chahta hoon.
+
+Tum Kanpur mein ho aur main tumse milne bhi aaunga. Ek din saamne baithkar tumse baat karna hai, tumhari smile dekhni hai aur tumhe batana hai ki tum mere liye kitni special ban gayi ho.
+
+Main tumhe impress karne ke liye perfect hone ka natak nahi karunga. Bas Jagan banke tumhare saamne rehna chahta hoon.
+
+Aur haan, Madam Ji, tumhari permission ke bina tumhara haath bhi nahi pakadunga. ❤️
+
+With lots of affection,
+
+Jagan</p>
+   <div class="signature">Only yours, if you choose — Jagan ❤️</div>
+  </div>
+ </div>
+</section>
+
+<!-- SHAYARI -->
+<section id="shayari">
+ <div class="wrap center">
+  <p class="eyebrow">Some words for you</p>
+  <h2>Thodi Si Shayari, Madam Ji 🌹</h2>
+  <div class="grid">
+   <div class="card">
+    <div class="emoji">🌷</div>
+    <h3>Ek Nayi Si Feeling</h3>
+    <p class="poem">Na jaane kab ye silsila shuru hua,
+Teri baaton se dil ko sukoon hua.
+Ab har din bas itna sa khayal aata hai,
+Kaash thoda aur waqt tere naam hua.</p>
+   </div>
+   <div class="card">
+    <div class="emoji">❤️</div>
+    <h3>Tumhari Muskurahat</h3>
+    <p class="poem">Teri hasi ki wajah ban paun,
+Tere bure din mein sukoon ban paun.
+Zaroorat nahi duniya ki har khushi ki,
+Bas tere chehre ki muskurahat ban paun.</p>
+   </div>
+   <div class="card">
+    <div class="emoji">✨</div>
+    <h3>Kanpur Se Mere Dil Tak</h3>
+    <p class="poem">Faasle shehron ke hain, dil ke nahi,
+Kuch baatein lafzon mein bayan hoti nahi.
+Ek din saamne baithkar kahunga tumse,
+Tum achhi lagti ho, bas yun hi nahi.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- HARYANVI SONG MEANING -->
+<section id="song">
+ <div class="wrap">
+  <div class="center">
+   <p class="eyebrow">The meaning behind these lines</p>
+   <h2>Until Your Yes ❤️</h2>
+   <p class="muted">A heartfelt English rendering of the Haryanvi lines you shared.</p>
+  </div>
+  <div class="paper center">
+   <p class="poem">There is still so much tea left to share,
+So many little moments waiting for us there.
+There is still so much life left in me,
+And so many dreams waiting to be seen.
+
+There are places we have yet to go,
+And a thousand memories left to know.
+My heart still has so much love to give,
+So many beautiful days left to live.
+
+For you, I'd leave the whole world behind,
+Because no other path feels right to my mind.
+There are still so many glances left to share,
+And so many names we could write together there.
+
+I could remain devoted to you for years,
+Through every smile, through all your tears.
+The doorstep still waits for your arrival,
+And the doors still hope for your smile.
+
+There are still names left to write together,
+And dreams to hold on to forever.
+All that's left, my dear, is your yes.
+Just your yes… that's all I wish for.</p>
+   <p class="signature">— Jagan</p>
+  </div>
+ </div>
+</section>
+
+<!-- NOTES -->
+<section id="notes">
+ <div class="wrap">
+  <div class="center">
+   <p class="eyebrow">Little messages, just for you</p>
+   <h2>Chhote Chhote Notes 💌</h2>
+   <p class="muted">Har note mein ek chhoti si baat chhupi hai. Tap karke padhna.</p>
+  </div>
+  <div class="grid" id="notesGrid"></div>
+ </div>
+</section>
+
+<!-- GIFTS -->
+<section id="gifts">
+ <div class="wrap">
+  <div class="center">
+   <p class="eyebrow">A little wishlist</p>
+   <h2>Something Cute for You 🎁</h2>
+   <p class="muted">A few little gifts I would love to give you someday.</p>
+  </div>
+  <div class="grid">
+   <div class="card gift">
+    <div class="emoji">🧸</div>
+    <h3>A Cute Teddy</h3>
+    <p>A soft little hug whenever I can't be there.</p>
+    <span class="price">A cuddly surprise</span>
+    <a class="btn" target="_blank" rel="noopener" href="https://www.amazon.in/s?k=cute+teddy+bear+soft+toy">Buy a Teddy 🎁</a>
+   </div>
+   <div class="card gift">
+    <div class="emoji">🌹</div>
+    <h3>Flowers for You</h3>
+    <p>Because some people deserve flowers for no reason.</p>
+    <span class="price">A little bouquet</span>
+    <a class="btn" target="_blank" rel="noopener" href="https://www.amazon.in/s?k=artificial+rose+bouquet+gift">Choose Flowers 🌹</a>
+   </div>
+   <div class="card gift">
+    <div class="emoji">📖</div>
+    <h3>A Book</h3>
+    <p>For all the stories you love and all the worlds you explore.</p>
+    <span class="price">A story for Madam Ji</span>
+    <a class="btn" target="_blank" rel="noopener" href="https://www.amazon.in/s?k=romantic+novel+books">Choose a Book 📚</a>
+   </div>
+   <div class="card gift">
+    <div class="emoji">💍</div>
+    <h3>A Little Keepsake</h3>
+    <p>Something small that reminds you of a beautiful moment.</p>
+    <span class="price">A tiny memory</span>
+    <a class="btn" target="_blank" rel="noopener" href="https://www.amazon.in/s?k=heart+pendant+gift+for+her">See Keepsakes 💗</a>
+   </div>
+  </div>
+  <p class="center muted" style="font-size:.85rem;margin-top:18px">
+   These links open shopping searches. No purchase is made automatically.
+  </p>
+ </div>
+</section>
+
+<!-- PROPOSAL -->
+<section id="proposal">
+ <div class="wrap center">
+  <p class="eyebrow">The question I wanted to ask</p>
+  <div class="proposal">
+   <div class="floating">💐</div>
+   <h2>Madam Ji, Arya…</h2>
+   <p style="font-size:1.2rem;color:#f5dce5">
+    Kya tum mujhe apni life mein ek special jagah dogi?<br>
+    Kya hum ek doosre ko aur achhe se jaan sakte hain?<br>
+    Kya tum mere saath is khoobsurat journey ki shuruaat karogi?
+   </p>
+   <h2 style="color:#ffc5d7">Will You Be Mine? ❤️</h2>
+   <p class="muted">No pressure, no hurry. I want your honest answer.</p>
+   <div class="yes-buttons">
+    <button class="btn" onclick="proposalAnswer('yes')">YES ❤️</button>
+    <button class="btn outline" onclick="proposalAnswer('always')">ALWAYS YES 💍</button>
+   </div>
+   <div id="proposalReply" style="margin-top:25px;font-size:1.2rem;color:#ffd5e1"></div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<footer class="footer">
+ <div class="wrap">
+  Made with a little courage and lots of affection.<br>
+  <span style="color:#f0b8ca">For Arya, from Jagan ❤️</span>
+ </div>
+</footer>
+
+<div class="modal hidden" id="noteModal" onclick="if(event.target===this)closeNote()">
+ <div class="modalbox">
+  <button class="close" onclick="closeNote()">×</button>
+  <p class="eyebrow">A tiny note for you</p>
+  <h2 id="noteTitle"></h2>
+  <p id="noteText"></p>
+  <p style="text-align:right">— Jagan ❤️</p>
+ </div>
+</div>
+
+<script>
+function openWebsite(){
+ document.getElementById('gate').classList.add('hidden');
+}
+
+function proposalAnswer(answer){
+ const reply=document.getElementById('proposalReply');
+ if(answer==='yes'){
+  reply.innerHTML="You just made my day, Madam Ji! 🥹❤️<br>Let's take this one beautiful step at a time.";
+ }else{
+  reply.innerHTML="ALWAYS YES? 🥹💍<br>Madam Ji, ab toh Jagan ke chehre par smile aa gayi!";
+ }
+}
+
+const notes=[
+ ["A Little Smile","Tumhari smile ka koi reason ho ya na ho, meri taraf se ek reason hamesha rahega — tum."],
+ ["My Favourite Notification","Pata nahi kyun, lekin tumhara message aata hai toh phone kuch zyada hi special lagne lagta hai."],
+ ["Madam Ji","Tumhe Madam Ji bulana bhi achha lagta hai. Thoda attitude, thodi cuteness aur bahut saari apni si feeling."],
+ ["One More Conversation","Kabhi-kabhi bas mann karta hai ki tumse baat chalti rahe aur waqt thoda dheere chale."],
+ ["A Hug Is Pending","Jab milenge na, ek hug pending rahega. Lekin sirf tab, jab tum comfortable hogi."],
+ ["Kanpur Plans","Kanpur aane ka ek reason toh hai hi — tumse milna, saamne baithkar baatein karna."],
+ ["A Small Promise","Main perfect hone ka promise nahi karta. Lekin tumhari baat sunne, respect karne aur honestly rehne ki koshish zaroor karunga."],
+ ["You Are Special","Abhi toh bas 7–8 din hue hain, lekin tumne mere ordinary days ko thoda special bana diya hai."],
+ ["A Random Thought","Aaj bhi ek random thought aaya — kaash abhi tumse baat ho rahi hoti."],
+ ["One Day","Ek din tumhare saath chai, thodi si baatein aur bahut saari hasi. Bas itni si wish hai."]
+];
+
+const notesGrid=document.getElementById('notesGrid');
+
+notes.forEach((note,index)=>{
+ const box=document.createElement('div');
+ box.className='card note';
+ box.innerHTML=`
+  <small>NOTE ${String(index+1).padStart(2,'0')}</small>
+  <div class="emoji">💌</div>
+  <h3>${note[0]}</h3>
+  <p>Tap to read this little message…</p>`;
+ box.onclick=()=>openNote(index);
+ notesGrid.appendChild(box);
+});
+
+function openNote(index){
+ document.getElementById('noteTitle').textContent=notes[index][0];
+ document.getElementById('noteText').textContent=notes[index][1];
+ document.getElementById('noteModal').classList.remove('hidden');
+}
+function closeNote(){
+ document.getElementById('noteModal').classList.add('hidden');
+}
+</script>
+
+</body>
+</html>
